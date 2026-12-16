@@ -1,0 +1,29 @@
+name: tick
+# Calls the live system every 5 minutes. The system decides what is due: reading emails, trading while the
+# US market is open, selling on time, sending the evening report. Calling it twice does no harm (it locks).
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: tick
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Call /api/tick
+        shell: bash # bash with pipefail, so a failed call turns the run red instead of looking green
+        env:
+          TICK_URL: ${{ secrets.TICK_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$TICK_URL" ] || [ -z "$CRON_SECRET" ]; then
+            echo "::error::The TICK_URL and/or CRON_SECRET repository secret is missing. Nothing is being traded or reported."
+            exit 1
+          fi
+          curl -fsS --max-time 100 --retry 2 --retry-delay 5 -X POST \
+            -H "Authorization: Bearer $CRON_SECRET" "$TICK_URL" | head -c 600

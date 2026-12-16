@@ -1,0 +1,30 @@
+{
+  "name": "anchorline-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "imapflow": "^1.0.0",
+    "mailparser": "^3.7.0",
+    "next": "16.4.6",
+    "nodemailer": "^7.0.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.4.0",
+    "@types/node": "^24.19.4",
+    "@types/nodemailer": "^7.0.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tsx": "^4.20.0",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}

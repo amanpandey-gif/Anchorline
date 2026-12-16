@@ -1,0 +1,1985 @@
+{
+ "url": "https://anchorline-pilot-six.vercel.app/karthik",
+ "at": "2026-12-14T18:26:29.622Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.79,
+    0.85,
+    0.56
+   ],
+   "motion": {
+    "elements": 10,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 10,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 2482,
+     "screens": 2.8,
+     "words": 688,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 7,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Every trade, every reason, every cost",
+     "words": 6,
+     "chars": 37,
+     "lines": 1,
+     "size": 26,
+     "vw": 1.8,
+     "font": "Public Sans",
+     "weight": 700,
+     "tracking": -0.02,
+     "leading": 1.15,
+     "top": 24,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "Every trade, every reason, every cost",
+     "words": 6,
+     "lines": 1,
+     "size": 26,
+     "font": "Public Sans"
+    },
+    "headings": [
+     {
+      "text": "$99,969.17",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Public Sans",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.17,
+      "top": 165,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 1,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": null,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Public Sans",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      24,
+      26,
+      32
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Public Sans",
+      "size": 13,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.4
+     },
+     "measureChars": 62,
+     "max": {
+      "size": 32,
+      "vw": 2.2,
+      "font": "Public Sans",
+      "text": "$99,969.17"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.03,
+     "smallText": 20
+    },
+    "eyebrows": [
+     {
+      "text": "Portfolio value",
+      "above": "$99,969.17",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 142
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#131415",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.05,
+      "l": 0.08
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0d0e0f",
+       "top": 257,
+       "hsl": {
+        "h": 210,
+        "s": 0.07,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ececee",
+       "share": 0.62
+      },
+      {
+       "color": "#8d9096",
+       "share": 0.31
+      },
+      {
+       "color": "#878a91",
+       "share": 0.05
+      },
+      {
+       "color": "#e5566f",
+       "share": 0.01
+      },
+      {
+       "color": "#3fb27f",
+       "share": 0.01
+      }
+     ],
+     "button": null,
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 0,
+     "inHero": 0,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 1,
+     "hairlineSamples": [
+      "aside.side 224px"
+     ],
+     "outlinedBoxes": 9,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 14,
+     "boxRadius": 10,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 257
+      },
+      {
+       "count": 5,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 967
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "svg",
+      "ratio": 0.27
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 900,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "public sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 2482,
+    "margins": {
+     "left": 50,
+     "right": 49
+    },
+    "sections": [
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 257,
+      "height": 390,
+      "words": 3,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Portfolio over time",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 273,
+      "right": 49,
+      "textLeft": 273,
+      "textRight": 1028,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 662,
+      "height": 232,
+      "words": 37,
+      "media": 0,
+      "middle": 143,
+      "heading": {
+       "text": "Held right now",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 273,
+      "right": 49,
+      "textLeft": 273,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 910,
+      "height": 169,
+      "words": 38,
+      "media": 0,
+      "middle": 162,
+      "heading": {
+       "text": "The five sessions",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 273,
+      "right": 49,
+      "textLeft": 273,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 1095,
+      "height": 401,
+      "words": 195,
+      "media": 0,
+      "middle": 62,
+      "heading": {
+       "text": "All trades",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 273,
+      "right": 49,
+      "textLeft": 273,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Every trade, every reason, every cost",
+      "size": 26,
+      "top": 24,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 273,
+      "n": 6
+     },
+     {
+      "x": 252,
+      "n": 2
+     },
+     {
+      "x": 861,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 10,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.1,
+    "voidBox": {
+     "x": 0,
+     "y": 300,
+     "w": 240,
+     "h": 540
+    }
+   },
+   "app": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "dark": true,
+    "ground": "#131415",
+    "sidebar": {
+     "w": 224,
+     "tag": "aside",
+     "links": 6,
+     "share": 0.16
+    },
+    "topbar": null,
+    "canvas": {
+     "left": 28,
+     "right": 49
+    },
+    "hero": {
+     "text": "Every trade, every reason, every cost",
+     "words": 6,
+     "chars": 37,
+     "lines": 1,
+     "size": 26,
+     "vw": 1.8,
+     "font": "Public Sans",
+     "weight": 700,
+     "tracking": -0.02,
+     "leading": 1.15,
+     "top": 24,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 2,
+    "layout": {
+     "panels": 9,
+     "firstScreen": 3,
+     "ragged": [
+      {
+       "diff": 434,
+       "top": 1695
+      }
+     ],
+     "voids": [
+      {
+       "gap": 45,
+       "at": 1552,
+       "panel": "Instructions received"
+      }
+     ]
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 26,
+     "radii": [
+      [
+       0,
+       12
+      ],
+      [
+       10,
+       9
+      ],
+      [
+       6,
+       5
+      ]
+     ],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 25,
+     "leftAligned": 0,
+     "figures": 28,
+     "tabularShare": 1,
+     "kpiMax": 32
+    },
+    "rows": {
+     "count": 14,
+     "median": 82
+    },
+    "chartHues": 1,
+    "placeholders": [],
+    "type": {
+     "under13": 0.28,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      24,
+      26,
+      32
+     ]
+    },
+    "title": {
+     "text": "Every trade, every reason, every cost",
+     "size": 26,
+     "top": 24
+    },
+    "colourShare": 0.002
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.8,
+    0.95,
+    0.96,
+    0.84
+   ],
+   "motion": {
+    "elements": 10,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 10,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 3462,
+     "screens": 3.4,
+     "words": 675,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 7,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Every trade, every reason, every cost",
+     "words": 6,
+     "chars": 37,
+     "lines": 1,
+     "size": 22,
+     "vw": 2.9,
+     "font": "Public Sans",
+     "weight": 700,
+     "tracking": -0.02,
+     "leading": 1.15,
+     "top": 18,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "Every trade, every reason, every cost",
+     "words": 6,
+     "lines": 1,
+     "size": 22,
+     "font": "Public Sans"
+    },
+    "headings": [
+     {
+      "text": "$99,967.27",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Public Sans",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 200,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 1,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": null,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Public Sans",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      22,
+      24,
+      32
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Public Sans",
+      "size": 13,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.4
+     },
+     "measureChars": 86,
+     "max": {
+      "size": 32,
+      "vw": 4.2,
+      "font": "Public Sans",
+      "text": "$99,967.27"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.03,
+     "smallText": 18
+    },
+    "eyebrows": [
+     {
+      "text": "Portfolio value",
+      "above": "$99,967.27",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 177
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#131415",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.05,
+      "l": 0.08
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0d0e0f",
+       "top": 160,
+       "hsl": {
+        "h": 210,
+        "s": 0.07,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ececee",
+       "share": 0.63
+      },
+      {
+       "color": "#8d9096",
+       "share": 0.32
+      },
+      {
+       "color": "#878a91",
+       "share": 0.04
+      },
+      {
+       "color": "#e5566f",
+       "share": 0.01
+      },
+      {
+       "color": "#3fb27f",
+       "share": 0.01
+      }
+     ],
+     "button": null,
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 0,
+     "inHero": 0,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 5,
+     "hairlineSamples": [
+      "aside.side 768px",
+      "div.kpi 367px",
+      "div.kpi 367px",
+      "div.kpi 367px",
+      "div.sess.now 341px"
+     ],
+     "outlinedBoxes": 9,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 14,
+     "boxRadius": 10,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 275
+      },
+      {
+       "count": 5,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1093
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "svg",
+      "ratio": 0.17
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": true,
+     "height": 64,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "public sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 3462,
+    "margins": {
+     "left": 16,
+     "right": 37
+    },
+    "sections": [
+     {
+      "sel": "div.titlerow",
+      "tag": "div",
+      "top": 18,
+      "height": 122,
+      "words": 38,
+      "media": 0,
+      "middle": 9,
+      "heading": {
+       "text": "Every trade, every reason, every cost",
+       "size": 22,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 34,
+      "textLeft": 16,
+      "textRight": 34,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.kpis",
+      "tag": "div",
+      "top": 160,
+      "height": 326,
+      "words": 26,
+      "media": 0,
+      "middle": 172,
+      "heading": {
+       "text": "$99,967.27",
+       "size": 32,
+       "tag": "span"
+      },
+      "left": 37,
+      "right": 256,
+      "textLeft": 37,
+      "textRight": 256,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 502,
+      "height": 271,
+      "words": 3,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Portfolio over time",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 592,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 789,
+      "height": 232,
+      "words": 37,
+      "media": 0,
+      "middle": 52,
+      "heading": {
+       "text": "Held right now",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 1036,
+      "height": 379,
+      "words": 38,
+      "media": 0,
+      "middle": 239,
+      "heading": {
+       "text": "The five sessions",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 1431,
+      "height": 659,
+      "words": 195,
+      "media": 0,
+      "middle": 30,
+      "heading": {
+       "text": "All trades",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span6",
+      "tag": "section",
+      "top": 2106,
+      "height": 163,
+      "words": 32,
+      "media": 0,
+      "middle": 111,
+      "heading": {
+       "text": "What it has learned about its sources",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span6",
+      "tag": "section",
+      "top": 2285,
+      "height": 148,
+      "words": 20,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Instructions received",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 92,
+      "textLeft": 37,
+      "textRight": 92,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span6",
+      "tag": "section",
+      "top": 2448,
+      "height": 217,
+      "words": 32,
+      "media": 0,
+      "middle": 66,
+      "heading": {
+       "text": "What it costs to run",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span6",
+      "tag": "section",
+      "top": 2681,
+      "height": 613,
+      "words": 224,
+      "media": 0,
+      "middle": 24,
+      "heading": {
+       "text": "System log",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Every trade, every reason, every cost",
+      "size": 22,
+      "top": 18,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 37,
+      "n": 8
+     },
+     {
+      "x": 16,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 10,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "dark": true,
+    "ground": "#131415",
+    "sidebar": null,
+    "topbar": null,
+    "canvas": {
+     "left": 16,
+     "right": 37
+    },
+    "hero": {
+     "text": "Every trade, every reason, every cost",
+     "words": 6,
+     "chars": 37,
+     "lines": 1,
+     "size": 22,
+     "vw": 2.9,
+     "font": "Public Sans",
+     "weight": 700,
+     "tracking": -0.02,
+     "leading": 1.15,
+     "top": 18,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 2,
+    "layout": {
+     "panels": 9,
+     "firstScreen": 3,
+     "ragged": [],
+     "voids": [
+      {
+       "gap": 45,
+       "at": 2325,
+       "panel": "Instructions received"
+      }
+     ]
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 26,
+     "radii": [
+      [
+       0,
+       12
+      ],
+      [
+       10,
+       9
+      ],
+      [
+       6,
+       5
+      ]
+     ],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 25,
+     "leftAligned": 0,
+     "figures": 28,
+     "tabularShare": 1,
+     "kpiMax": 32
+    },
+    "rows": {
+     "count": 14,
+     "median": 82
+    },
+    "chartHues": 1,
+    "placeholders": [],
+    "type": {
+     "under13": 0.28,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      22,
+      24,
+      32
+     ]
+    },
+    "title": {
+     "text": "Every trade, every reason, every cost",
+     "size": 22,
+     "top": 18
+    },
+    "colourShare": 0.004
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.77,
+    0.93,
+    0.91,
+    0.85,
+    0.92,
+    0.86
+   ],
+   "motion": {
+    "elements": 10,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 10,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 4879,
+     "screens": 5.8,
+     "words": 675,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 7,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 2,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Every trade, every reason, every cost",
+     "words": 6,
+     "chars": 37,
+     "lines": 2,
+     "size": 22,
+     "vw": 5.6,
+     "font": "Public Sans",
+     "weight": 700,
+     "tracking": -0.02,
+     "leading": 1.15,
+     "top": 18,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "Every trade, every reason, every cost",
+     "words": 6,
+     "lines": 2,
+     "size": 22,
+     "font": "Public Sans"
+    },
+    "headings": [
+     {
+      "text": "Every trade, every reason, every cost",
+      "words": 6,
+      "chars": 37,
+      "lines": 2,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": -0.015,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 18,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "$99,966.80",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Public Sans",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 248,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "-$33.20",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Public Sans",
+      "weight": 500,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 363,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "0",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Public Sans",
+      "weight": 500,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.04,
+      "top": 363,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "5.8%",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Public Sans",
+      "weight": 500,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 468,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 5,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Public Sans",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      22,
+      24,
+      32
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Public Sans",
+      "size": 13,
+      "leading": 1.45,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.4
+     },
+     "measureChars": 31,
+     "max": {
+      "size": 32,
+      "vw": 8.2,
+      "font": "Public Sans",
+      "text": "$99,966.80"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.03,
+     "smallText": 18
+    },
+    "eyebrows": [
+     {
+      "text": "Portfolio value",
+      "above": "$99,966.80",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 225
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#131415",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.05,
+      "l": 0.08
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0d0e0f",
+       "top": 208,
+       "hsl": {
+        "h": 210,
+        "s": 0.07,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ececee",
+       "share": 0.63
+      },
+      {
+       "color": "#8d9096",
+       "share": 0.32
+      },
+      {
+       "color": "#878a91",
+       "share": 0.04
+      },
+      {
+       "color": "#e5566f",
+       "share": 0.01
+      },
+      {
+       "color": "#3fb27f",
+       "share": 0.01
+      }
+     ],
+     "button": null,
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 0,
+     "inHero": 0,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 1,
+     "hairlineSamples": [
+      "aside.side 390px"
+     ],
+     "outlinedBoxes": 9,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 14,
+     "boxRadius": 10,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 322
+      },
+      {
+       "count": 5,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1035
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "svg",
+      "ratio": 0.09
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": true,
+     "height": 64,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "public sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 4879,
+    "margins": {
+     "left": 16,
+     "right": 37
+    },
+    "sections": [
+     {
+      "sel": "div.titlerow",
+      "tag": "div",
+      "top": 18,
+      "height": 170,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Every trade, every reason, every cost",
+       "size": 22,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 19,
+      "textLeft": 16,
+      "textRight": 19,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.kpis",
+      "tag": "div",
+      "top": 208,
+      "height": 326,
+      "words": 26,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "$99,966.80",
+       "size": 32,
+       "tag": "span"
+      },
+      "left": 37,
+      "right": 67,
+      "textLeft": 37,
+      "textRight": 67,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 550,
+      "height": 165,
+      "words": 3,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Portfolio over time",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 214,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 731,
+      "height": 232,
+      "words": 24,
+      "media": 0,
+      "middle": 24,
+      "heading": {
+       "text": "Held right now",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 978,
+      "height": 379,
+      "words": 38,
+      "media": 0,
+      "middle": 13,
+      "heading": {
+       "text": "The five sessions",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span12",
+      "tag": "section",
+      "top": 1373,
+      "height": 1584,
+      "words": 183,
+      "media": 0,
+      "middle": 24,
+      "heading": {
+       "text": "All trades",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span6",
+      "tag": "section",
+      "top": 2973,
+      "height": 205,
+      "words": 32,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "What it has learned about its sources",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span6",
+      "tag": "section",
+      "top": 3193,
+      "height": 167,
+      "words": 20,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Instructions received",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 48,
+      "textLeft": 37,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span6",
+      "tag": "section",
+      "top": 3376,
+      "height": 259,
+      "words": 32,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "What it costs to run",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.card.span6",
+      "tag": "section",
+      "top": 3651,
+      "height": 1042,
+      "words": 224,
+      "media": 0,
+      "middle": 24,
+      "heading": {
+       "text": "System log",
+       "size": 16,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Every trade, every reason, every cost",
+      "size": 22,
+      "top": 18,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 37,
+      "n": 8
+     },
+     {
+      "x": 16,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 10,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "dark": true,
+    "ground": "#131415",
+    "sidebar": null,
+    "topbar": null,
+    "canvas": {
+     "left": 16,
+     "right": -228
+    },
+    "hero": {
+     "text": "Every trade, every reason, every cost",
+     "words": 6,
+     "chars": 37,
+     "lines": 2,
+     "size": 22,
+     "vw": 5.6,
+     "font": "Public Sans",
+     "weight": 700,
+     "tracking": -0.02,
+     "leading": 1.15,
+     "top": 18,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 2,
+    "layout": {
+     "panels": 9,
+     "firstScreen": 3,
+     "ragged": [],
+     "voids": [
+      {
+       "gap": 45,
+       "at": 3233,
+       "panel": "Instructions received"
+      }
+     ]
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 23,
+     "radii": [
+      [
+       10,
+       9
+      ],
+      [
+       0,
+       9
+      ],
+      [
+       6,
+       5
+      ]
+     ],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 25,
+     "leftAligned": 0,
+     "figures": 28,
+     "tabularShare": 1,
+     "kpiMax": 32
+    },
+    "rows": {
+     "count": 14,
+     "median": 121
+    },
+    "chartHues": 1,
+    "placeholders": [],
+    "type": {
+     "under13": 0.26,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      22,
+      24,
+      32
+     ]
+    },
+    "title": {
+     "text": "Every trade, every reason, every cost",
+     "size": 22,
+     "top": 18
+    },
+    "colourShare": 0.003
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "ragged-row",
+   "width": 1440,
+   "message": "1 pair(s) of cards in one row end at different heights (by 434px).",
+   "fix": "Cards that share a row share a bottom edge: balance them by their content (the same number of rows, a block of similar height beside it), or stack them. In testing, ragged rows were marked down every time."
+  },
+  {
+   "level": "WARN",
+   "id": "below-fold",
+   "width": 1440,
+   "message": "Only 3 of 9 blocks start on the first 1440px screen.",
+   "fix": "Every block the brief names shows its header and first rows on the first desktop screen: size the headline block to its question, cap long lists with \"View all\", and put time-sensitive blocks before long tables."
+  },
+  {
+   "level": "WARN",
+   "id": "panel-void",
+   "width": 1440,
+   "message": "1 card(s) hold a blank band inside: 45px in \"Instructions received\".",
+   "fix": "A card stretches to its neighbour only when it has content to fill. Keep a legend or a note directly under its chart (only an action or a total may sit at a stretched card's foot), let a short card keep its own height (align-items: start), and let a filtered block shrink to its rows."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\adars\\OneDrive\\Desktop\\MESA ACADEMICS\\CLAUDE\\ai-builds\\anchorline-pilot\\.taste-skill\\inspect-karthik\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\adars\\OneDrive\\Desktop\\MESA ACADEMICS\\CLAUDE\\ai-builds\\anchorline-pilot\\.taste-skill\\inspect-karthik\\desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\adars\\OneDrive\\Desktop\\MESA ACADEMICS\\CLAUDE\\ai-builds\\anchorline-pilot\\.taste-skill\\inspect-karthik\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\adars\\OneDrive\\Desktop\\MESA ACADEMICS\\CLAUDE\\ai-builds\\anchorline-pilot\\.taste-skill\\inspect-karthik\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\adars\\OneDrive\\Desktop\\MESA ACADEMICS\\CLAUDE\\ai-builds\\anchorline-pilot\\.taste-skill\\inspect-karthik\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\adars\\OneDrive\\Desktop\\MESA ACADEMICS\\CLAUDE\\ai-builds\\anchorline-pilot\\.taste-skill\\inspect-karthik\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
