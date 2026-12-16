@@ -4,8 +4,8 @@ const TRADING = "https://paper-api.alpaca.markets";
 const DATA = "https://data.alpaca.markets";
 
 function headers(): Record<string, string> {
-  const id = process.env.ALPACA_KEY_ID;
-  const secret = process.env.ALPACA_SECRET_KEY;
+  const id = process.env.BROKER_KEY_ID;
+  const secret = process.env.BROKER_SECRET_KEY;
   if (!id || !secret) throw new Error("Alpaca keys are not set");
   return { "APCA-API-KEY-ID": id, "APCA-API-SECRET-KEY": secret, "Content-Type": "application/json" };
 }

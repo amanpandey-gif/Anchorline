@@ -1,5 +1,5 @@
 name: report-preview
-# Manual only. Emails a PREVIEW of the evening report to the system's own mailbox (MAIL_ADDRESS), never to the report
+# Manual only. Emails a PREVIEW of the evening report to the system's own mailbox (SMTP_ADDRESS), never to the report
 # recipient, and it does not count as the day's report.
 on:
   workflow_dispatch: {}
@@ -12,14 +12,14 @@ jobs:
       - name: Ask the system to send a preview
         shell: bash
         env:
-          TICK_URL: ${{ secrets.TICK_URL }}
-          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          SCHEDULER_URL: ${{ secrets.SCHEDULER_URL }}
+          SCHEDULER_TOKEN: ${{ secrets.SCHEDULER_TOKEN }}
         run: |
-          if [ -z "$TICK_URL" ] || [ -z "$CRON_SECRET" ]; then
-            echo "::error::The TICK_URL and/or CRON_SECRET repository secret is missing."
+          if [ -z "$SCHEDULER_URL" ] || [ -z "$SCHEDULER_TOKEN" ]; then
+            echo "::error::The SCHEDULER_URL and/or SCHEDULER_TOKEN repository secret is missing."
             exit 1
           fi
-          ADMIN_URL="${TICK_URL%/tick}/admin"
-          curl -fsS --max-time 60 -X POST -H "Authorization: Bearer $CRON_SECRET" -H "Content-Type: application/json" \
+          ADMIN_URL="${SCHEDULER_URL%/tick}/admin"
+          curl -fsS --max-time 60 -X POST -H "Authorization: Bearer $SCHEDULER_TOKEN" -H "Content-Type: application/json" \
             -d '{"action":"send-preview"}' "$ADMIN_URL"
           echo

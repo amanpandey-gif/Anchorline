@@ -1,4 +1,4 @@
-// The trading lifecycle: find news, decide, size, order, settle, sell on time, close out the pilot.
+﻿// The trading lifecycle: find news, decide, size, order, settle, sell on time, close out the pilot.
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { news, qa, world } from "./harness";
 
@@ -110,8 +110,8 @@ describe("entries", () => {
     await w.engine.tick();
     expect(w.s.placed).toHaveLength(0);
   });
-  it("E14 DRY_RUN: decides but never places an order", async () => {
-    const w = await world(TUE_OPEN, { news: appleNews(TUE_OPEN), decision: { entries: [idea()], exits: [], notes: "" } }, { DRY_RUN: "1" });
+  it("E14 SIMULATION_MODE: decides but never places an order", async () => {
+    const w = await world(TUE_OPEN, { news: appleNews(TUE_OPEN), decision: { entries: [idea()], exits: [], notes: "" } }, { SIMULATION_MODE: "1" });
     const r = await w.engine.tick();
     expect(w.s.placed).toHaveLength(0);
     expect(r.notes.join()).toMatch(/\[dry run\] would buy 33 AAPL/);
@@ -238,8 +238,8 @@ describe("settling and exits", () => {
     expect(r.notes.join()).toMatch(/sell AAPL not placed/);
     expect((await w.store.trades.all())[0].status).toBe("open");
   });
-  it("E31 DRY_RUN never sells", async () => {
-    const w = await world("2026-12-17T15:00:00.000Z", { orders: { "ord-seed": seedParent() }, positions: [pos()] }, { DRY_RUN: "1" });
+  it("E31 SIMULATION_MODE never sells", async () => {
+    const w = await world("2026-12-17T15:00:00.000Z", { orders: { "ord-seed": seedParent() }, positions: [pos()] }, { SIMULATION_MODE: "1" });
     await w.store.trades.save([seedTrade()]);
     const r = await w.engine.tick();
     expect(sells(w.s)).toHaveLength(0);
@@ -339,3 +339,4 @@ describe("client instructions by email", () => {
     expect((await w.store.instructions.all())[0]).toMatchObject({ applied: true, replySent: false });
   });
 });
+

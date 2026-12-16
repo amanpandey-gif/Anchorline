@@ -1,4 +1,4 @@
-// One tick of the pilot. A scheduler calls /api/tick every few minutes; each call does everything that is due:
+﻿// One tick of the pilot. A scheduler calls /api/tick every few minutes; each call does everything that is due:
 // read the client's emails, settle finished trades, sell what has to go, look for new trades, send the evening report.
 // A lock stops two ticks overlapping, and every step is wrapped so one failure never stops the rest.
 
@@ -15,10 +15,10 @@ import * as store from "./store";
 import { etDate, istDate, istMinutes, minutesBetween } from "./time";
 import type { InstructionRecord, Snapshot, Trade } from "./types";
 
-const dry = () => process.env.DRY_RUN === "1";
+const dry = () => process.env.SIMULATION_MODE === "1";
 const dashboardUrl = () =>
-  process.env.PUBLIC_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://anchorline-pilot-v2.vercel.app");
+  process.env.APP_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "");
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export type TickResult = {
@@ -528,7 +528,7 @@ async function maybeReport(now: Date, nowIso: string): Promise<boolean> {
     await store.log("note", `[dry run] report not sent: ${rep.subject}`);
     return false;
   }
-  await sendMail({ to: process.env.REPORT_TO || "squad_1@pg27.mesaschool.co", subject: rep.subject, text: rep.text, html: rep.html });
+  await sendMail({ to: process.env.REPORT_RECIPIENT || "squad_1@pg27.mesaschool.co", subject: rep.subject, text: rep.text, html: rep.html });
   await store.setJson("last-report", { day, at: nowIso, costTotal });
   await store.log("note", `evening report sent: ${rep.subject}`);
   return true;
@@ -564,12 +564,12 @@ async function composeReport(now: Date, nowIso: string, last: { at: string; cost
 }
 
 /**
- * Send a copy of the report to the system's own mailbox only (MAIL_ADDRESS), so the operator can see what the evening
+ * Send a copy of the report to the system's own mailbox only (SMTP_ADDRESS), so the operator can see what the evening
  * email looks like. It never goes to the report recipient, and it does not count as the day's report.
  */
 export async function previewReport(): Promise<{ subject: string }> {
-  const to = process.env.MAIL_ADDRESS;
-  if (!to) throw new Error("MAIL_ADDRESS is not set");
+  const to = process.env.SMTP_ADDRESS;
+  if (!to) throw new Error("SMTP_ADDRESS is not set");
   const now = new Date();
   const nowIso = now.toISOString();
   const last = await store.getJson<{ day: string; at: string; costTotal: number }>("last-report", { day: "", at: new Date(now.getTime() - 24 * 3600_000).toISOString(), costTotal: 0 });
@@ -590,3 +590,4 @@ export async function totalCost(now = new Date()): Promise<number> {
   }
   return sum;
 }
+

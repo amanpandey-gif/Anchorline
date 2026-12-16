@@ -5,7 +5,7 @@ import { alpaca } from "./alpaca";
 import { getJson, setJson } from "./store";
 import type { NewsItem } from "./types";
 
-const EDGAR_UA = process.env.EDGAR_USER_AGENT || `Anchorline pilot research ${process.env.MAIL_ADDRESS || "contact-unset"}`;
+const EDGAR_UA = process.env.DATA_USER_AGENT || `Anchorline pilot research ${process.env.SMTP_ADDRESS || "contact-unset"}`;
 
 const strip = (s: string) =>
   s

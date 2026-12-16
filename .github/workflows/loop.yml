@@ -36,11 +36,11 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-          TICK_URL: ${{ secrets.TICK_URL }}
-          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          SCHEDULER_URL: ${{ secrets.SCHEDULER_URL }}
+          SCHEDULER_TOKEN: ${{ secrets.SCHEDULER_TOKEN }}
         run: |
-          if [ -z "$TICK_URL" ] || [ -z "$CRON_SECRET" ]; then
-            echo "::error::The TICK_URL and/or CRON_SECRET repository secret is missing. Nothing is being traded or reported."
+          if [ -z "$SCHEDULER_URL" ] || [ -z "$SCHEDULER_TOKEN" ]; then
+            echo "::error::The SCHEDULER_URL and/or SCHEDULER_TOKEN repository secret is missing. Nothing is being traded or reported."
             exit 1
           fi
           start=$(date +%s)
@@ -51,7 +51,7 @@ jobs:
           while [ "$(date +%s)" -lt "$end" ]; do
             # hand over early (at 5 hours) so two loops overlap for a while; the tick lock makes that safe
             if [ "$handed" = 0 ] && [ $(( $(date +%s) - start )) -gt $hand ]; then gh workflow run loop.yml --repo "${{ github.repository }}" || true; handed=1; fi
-            code=$(curl -sS --max-time 100 -o /tmp/tick.out -w '%{http_code}' -X POST -H "Authorization: Bearer $CRON_SECRET" "$TICK_URL" || echo 000)
+            code=$(curl -sS --max-time 100 -o /tmp/tick.out -w '%{http_code}' -X POST -H "Authorization: Bearer $SCHEDULER_TOKEN" "$SCHEDULER_URL" || echo 000)
             head -c 300 /tmp/tick.out 2>/dev/null || true
             echo " [HTTP $code]"
             if [ "$code" != "200" ]; then echo "::warning::tick returned HTTP $code"; fi

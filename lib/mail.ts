@@ -8,14 +8,14 @@ import nodemailer from "nodemailer";
 export type Inbound = { uid: number; messageId: string; from: string; subject: string; text: string; date: string };
 
 function creds() {
-  const user = process.env.MAIL_ADDRESS;
-  const pass = (process.env.MAIL_APP_PASSWORD || "").replace(/\s+/g, "");
+  const user = process.env.SMTP_ADDRESS;
+  const pass = (process.env.SMTP_APP_PASSWORD || "").replace(/\s+/g, "");
   if (!user || !pass) throw new Error("mailbox is not configured");
   return { user, pass };
 }
 
 export function mailConfigured(): boolean {
-  return !!process.env.MAIL_ADDRESS && !!process.env.MAIL_APP_PASSWORD;
+  return !!process.env.SMTP_ADDRESS && !!process.env.SMTP_APP_PASSWORD;
 }
 
 export async function sendMail(m: { to: string; subject: string; text: string; html?: string; inReplyTo?: string }): Promise<string> {
@@ -49,7 +49,7 @@ export function senderAuthentic(headerLines: string[], from: string): boolean | 
 }
 
 const allowed = () =>
-  (process.env.ALLOWED_SENDERS || "squad_1@pg27.mesaschool.co")
+  (process.env.ALLOWED_EMAILS || "squad_1@pg27.mesaschool.co")
     .split(",")
     .map((s) => s.trim().toLowerCase())
     .filter(Boolean);

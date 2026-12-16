@@ -1,4 +1,4 @@
-// The graded behaviour: an evening report to squad_1@ before each US open, every day, including quiet days.
+﻿// The graded behaviour: an evening report to squad_1@ before each US open, every day, including quiet days.
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { qa, world } from "./harness";
 
@@ -152,12 +152,12 @@ describe("active-day report content", () => {
     await w.engine.tick();
     for (const bad of ["NaN", "undefined", "[object", "Infinity", "null"]) expect(qa.sent[0].text).not.toContain(bad);
   });
-  it("R23 the dashboard link in the report is the live v2 site (needs PUBLIC_URL)", async () => {
-    const w = await world(T("15", "13:00"), closed, { PUBLIC_URL: "https://anchorline-pilot-v2.vercel.app" });
+  it("R23 the dashboard link in the report is the live site (needs APP_URL)", async () => {
+    const w = await world(T("15", "13:00"), closed, { APP_URL: "https://anchorline.vercel.app" });
     await w.engine.tick();
-    expect(qa.sent[0].text).toContain("Dashboard: https://anchorline-pilot-v2.vercel.app");
+    expect(qa.sent[0].text).toContain("Dashboard: https://anchorline.vercel.app");
   });
-  it("R24 with PUBLIC_URL unset the report must not point at a site that is not ours", async () => {
+  it("R24 with APP_URL unset the report must not point at a site that is not ours", async () => {
     const w = await world(T("15", "13:00"), closed);
     await w.engine.tick();
     expect(qa.sent[0].text).not.toContain("https://anchorline-pilot.vercel.app");
@@ -184,13 +184,13 @@ describe("report resilience", () => {
     expect(qa.sent).toHaveLength(0);
     w.setNow(T("15", "13:10")); expect((await w.engine.tick()).reportSent).toBe(true);
   });
-  it("R32 REPORT_TO overrides the recipient", async () => {
-    const w = await world(T("15", "13:00"), closed, { REPORT_TO: "other@example.test" });
+  it("R32 REPORT_RECIPIENT overrides the recipient", async () => {
+    const w = await world(T("15", "13:00"), closed, { REPORT_RECIPIENT: "other@example.test" });
     await w.engine.tick();
     expect(qa.sent[0].to).toBe("other@example.test");
   });
-  it("R33 DRY_RUN never sends a report", async () => {
-    const w = await world(T("15", "13:00"), closed, { DRY_RUN: "1" });
+  it("R33 SIMULATION_MODE never sends a report", async () => {
+    const w = await world(T("15", "13:00"), closed, { SIMULATION_MODE: "1" });
     await w.engine.tick();
     expect(qa.sent).toHaveLength(0);
   });
@@ -264,3 +264,4 @@ describe("report resilience", () => {
     expect(qa.sent[0].text).toMatch(/No trades have closed yet/);
   });
 });
+
