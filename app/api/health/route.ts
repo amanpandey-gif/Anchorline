@@ -11,9 +11,9 @@ export async function GET() {
     ok: true,
     storage: storageKind(),
     mailConfigured: mailConfigured(),
-    geminiConfigured: !!process.env.AI_API_KEY,
-    alpacaConfigured: !!process.env.BROKER_KEY_ID,
-    dryRun: process.env.SIMULATION_MODE === "1",
+    geminiConfigured: !!process.env.GEMINI_API_KEY,
+    alpacaConfigured: !!process.env.ALPACA_KEY_ID,
+    dryRun: process.env.DRY_RUN === "1",
     marketOpen: clock?.is_open ?? null,
     lastTick,
   });

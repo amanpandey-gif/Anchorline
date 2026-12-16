@@ -1,4 +1,4 @@
-﻿// One tick of the pilot. A scheduler calls /api/tick every few minutes; each call does everything that is due:
+// One tick of the pilot. A scheduler calls /api/tick every few minutes; each call does everything that is due:
 // read the client's emails, settle finished trades, sell what has to go, look for new trades, send the evening report.
 // A lock stops two ticks overlapping, and every step is wrapped so one failure never stops the rest.
 
@@ -15,9 +15,9 @@ import * as store from "./store";
 import { etDate, istDate, istMinutes, minutesBetween } from "./time";
 import type { InstructionRecord, Snapshot, Trade } from "./types";
 
-const dry = () => process.env.SIMULATION_MODE === "1";
+const dry = () => process.env.DRY_RUN === "1";
 const dashboardUrl = () =>
-  process.env.APP_URL ||
+  process.env.PUBLIC_URL ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "");
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 

@@ -9,10 +9,10 @@ export const PRICE = { inputPerM: 0.3, outputPerM: 2.5 };
 export type GeminiSchema = Record<string, unknown>;
 
 export async function askJson<T>(opts: { system: string; prompt: string; schema: GeminiSchema; purpose: string; maxOutputTokens?: number }): Promise<T> {
-  const key = process.env.AI_API_KEY;
-  if (!key) throw new Error("AI_API_KEY is not set");
-  const model = process.env.AI_MODEL || "gemini-3.6-flash";
-  const fallbacks = (process.env.AI_FALLBACK_MODELS || "").split(",").map((s) => s.trim()).filter(Boolean);
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error("GEMINI_API_KEY is not set");
+  const model = process.env.GEMINI_MODEL || "gemini-3.6-flash";
+  const fallbacks = (process.env.GEMINI_FALLBACK_MODELS || "").split(",").map((s) => s.trim()).filter(Boolean);
   let lastErr: unknown;
   for (const m of [model, ...fallbacks]) {
     for (let attempt = 0; attempt < 2; attempt++) {

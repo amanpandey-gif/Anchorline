@@ -18,12 +18,12 @@ jobs:
       - name: Call /api/tick
         shell: bash # bash with pipefail, so a failed call turns the run red instead of looking green
         env:
-          SCHEDULER_URL: ${{ secrets.SCHEDULER_URL }}
-          SCHEDULER_TOKEN: ${{ secrets.SCHEDULER_TOKEN }}
+          TICK_URL: ${{ secrets.TICK_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
         run: |
-          if [ -z "$SCHEDULER_URL" ] || [ -z "$SCHEDULER_TOKEN" ]; then
-            echo "::error::The SCHEDULER_URL and/or SCHEDULER_TOKEN repository secret is missing. Nothing is being traded or reported."
+          if [ -z "$TICK_URL" ] || [ -z "$CRON_SECRET" ]; then
+            echo "::error::The TICK_URL and/or CRON_SECRET repository secret is missing. Nothing is being traded or reported."
             exit 1
           fi
           curl -fsS --max-time 100 --retry 2 --retry-delay 5 -X POST \
-            -H "Authorization: Bearer $SCHEDULER_TOKEN" "$SCHEDULER_URL" | head -c 600
+            -H "Authorization: Bearer $CRON_SECRET" "$TICK_URL" | head -c 600

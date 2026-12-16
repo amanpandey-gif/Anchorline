@@ -1,4 +1,4 @@
-﻿// Who may instruct the system (mailbox allow-list) and who may call its endpoints (secret).
+// Who may instruct the system (mailbox allow-list) and who may call its endpoints (secret).
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 vi.setConfig({ testTimeout: 30000 });
 
@@ -21,9 +21,9 @@ beforeEach(() => {
   vi.resetModules();
   imap.__mbox = {};
   imap.__seen = [];
-  delete process.env.ALLOWED_EMAILS;
-  process.env.SMTP_ADDRESS = "pilot@example.test";
-  process.env.SMTP_APP_PASSWORD = "abcd efgh ijkl mnop";
+  delete process.env.ALLOWED_SENDERS;
+  process.env.MAIL_ADDRESS = "pilot@example.test";
+  process.env.MAIL_APP_PASSWORD = "abcd efgh ijkl mnop";
 });
 afterEach(() => vi.useRealTimers());
 
@@ -60,8 +60,8 @@ describe("mailbox allow-list", () => {
     imap.__mbox = { 1: raw('"squad_1@pg27.mesaschool.co" <attacker@evil.test>', "a", "b") };
     expect((await inbox()).accepted).toHaveLength(0);
   });
-  it("M06 ALLOWED_EMAILS accepts a comma list with spaces", async () => {
-    process.env.ALLOWED_EMAILS = " a@x.test , B@X.TEST ";
+  it("M06 ALLOWED_SENDERS accepts a comma list with spaces", async () => {
+    process.env.ALLOWED_SENDERS = " a@x.test , B@X.TEST ";
     imap.__mbox = { 1: raw("a@x.test", "1", "x"), 2: raw("b@x.test", "2", "x"), 3: raw("squad_1@pg27.mesaschool.co", "3", "x") };
     const r = await inbox();
     expect(r.accepted.map((m) => m.subject).sort()).toEqual(["1", "2"]);
@@ -136,10 +136,10 @@ describe("mailbox allow-list", () => {
     imap.__mbox = { 1: m };
     const r = await inbox();
     expect(r.accepted[0].subject).toMatch(/Cap/);
-    expect(r.accepted[0].text).toContain("cafÃ©");
+    expect(r.accepted[0].text).toContain("café");
   });
   it("M12 sending without credentials fails loudly, not silently", async () => {
-    delete process.env.SMTP_ADDRESS;
+    delete process.env.MAIL_ADDRESS;
     const { sendMail, mailConfigured } = await import("../../lib/mail");
     expect(mailConfigured()).toBe(false);
     await expect(sendMail({ to: "a@b.test", subject: "s", text: "t" })).rejects.toThrow(/not configured/);
@@ -156,7 +156,7 @@ describe("endpoint security", () => {
     vi.doMock("../../lib/engine", () => ({ tick: async () => ({ at: "x", opened: [], closed: [], instructions: 0, reportSent: false, notes: [], errors: [] }) }));
     return (method === "GET" ? GET : POST)(new Request("http://x/api/tick", { method, headers: hdr }));
   };
-  beforeEach(() => { process.env.SCHEDULER_TOKEN = "s3cret-value"; });
+  beforeEach(() => { process.env.CRON_SECRET = "s3cret-value"; });
   it("A01 no header: 401", async () => expect((await call({})).status).toBe(401));
   it("A02 wrong secret: 401", async () => expect((await call({ authorization: "Bearer nope" })).status).toBe(401));
   it("A03 same length wrong secret: 401 (constant-time compare path)", async () => expect((await call({ authorization: "Bearer s3cret-valuX" })).status).toBe(401));
@@ -169,8 +169,8 @@ describe("endpoint security", () => {
     expect((await call({ authorization: "Bearer s3cret-value" })).status).toBe(200);
     expect((await call({ authorization: "bearer s3cret-value" }, "GET")).status).toBe(200);
   });
-  it("A07 SCHEDULER_TOKEN unset: every call is refused, even with an empty header", async () => {
-    delete process.env.SCHEDULER_TOKEN;
+  it("A07 CRON_SECRET unset: every call is refused, even with an empty header", async () => {
+    delete process.env.CRON_SECRET;
     expect((await call({})).status).toBe(401);
     expect((await call({ authorization: "Bearer " })).status).toBe(401);
     expect((await call({ authorization: "Bearer undefined" })).status).toBe(401);
@@ -185,7 +185,7 @@ describe("endpoint security", () => {
   it("A09 health and state never reveal secrets or email bodies", async () => {
     vi.doUnmock("../../lib/engine");
     vi.resetModules();
-    process.env.BROKER_KEY_ID = "KEYIDVALUE123"; process.env.BROKER_SECRET_KEY = "SECRETVALUE456"; process.env.AI_API_KEY = "GEMINIVALUE789"; process.env.SMTP_APP_PASSWORD = "APPPASSVALUE";
+    process.env.ALPACA_KEY_ID = "KEYIDVALUE123"; process.env.ALPACA_SECRET_KEY = "SECRETVALUE456"; process.env.GEMINI_API_KEY = "GEMINIVALUE789"; process.env.MAIL_APP_PASSWORD = "APPPASSVALUE";
     vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ message: "down" }), { status: 503 })));
     const store = await import("../../lib/store");
     await store.instructions.save([{ id: "1", receivedAt: "2026-12-15T10:00:00.000Z", from: "squad_1@pg27.mesaschool.co", subject: "s", body: "PRIVATE BODY TEXT", intent: "other", summary: "sum", overrides: {}, applied: false, replySent: true }]);
@@ -198,7 +198,7 @@ describe("endpoint security", () => {
   it("A10 the state endpoint still answers when Alpaca is down (falls back to stored snapshot)", async () => {
     vi.doUnmock("../../lib/engine");
     vi.resetModules();
-    process.env.BROKER_KEY_ID = "k"; process.env.BROKER_SECRET_KEY = "s";
+    process.env.ALPACA_KEY_ID = "k"; process.env.ALPACA_SECRET_KEY = "s";
     vi.stubGlobal("fetch", vi.fn(async () => new Response("{}", { status: 503 })));
     const r = await (await import("../../app/api/state/route")).GET();
     expect(r.status).toBe(200);

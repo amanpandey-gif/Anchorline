@@ -5,7 +5,7 @@ export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
 function authorised(req: Request): boolean {
-  const secret = process.env.SCHEDULER_TOKEN;
+  const secret = process.env.CRON_SECRET;
   if (!secret) return false;
   const given = (req.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
   const a = Buffer.from(given);
