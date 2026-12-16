@@ -11,7 +11,7 @@ export async function GET() {
     ok: true,
     storage: storageKind(),
     mailConfigured: mailConfigured(),
-    geminiConfigured: !!process.env.GEMINI_API_KEY,
+    geminiConfigured: !!process.env.Gemini_API_KEY,
     alpacaConfigured: !!process.env.ALPACA_KEY_ID,
     dryRun: process.env.DRY_RUN === "1",
     marketOpen: clock?.is_open ?? null,

@@ -185,7 +185,7 @@ describe("endpoint security", () => {
   it("A09 health and state never reveal secrets or email bodies", async () => {
     vi.doUnmock("../../lib/engine");
     vi.resetModules();
-    process.env.ALPACA_KEY_ID = "KEYIDVALUE123"; process.env.ALPACA_SECRET_KEY = "SECRETVALUE456"; process.env.GEMINI_API_KEY = "GEMINIVALUE789"; process.env.MAIL_APP_PASSWORD = "APPPASSVALUE";
+    process.env.ALPACA_KEY_ID = "KEYIDVALUE123"; process.env.ALPACA_SECRET_KEY = "SECRETVALUE456"; process.env.Gemini_API_KEY = "GEMINIVALUE789"; process.env.MAIL_APP_PASSWORD = "APPPASSVALUE";
     vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ message: "down" }), { status: 503 })));
     const store = await import("../../lib/store");
     await store.instructions.save([{ id: "1", receivedAt: "2026-12-15T10:00:00.000Z", from: "squad_1@pg27.mesaschool.co", subject: "s", body: "PRIVATE BODY TEXT", intent: "other", summary: "sum", overrides: {}, applied: false, replySent: true }]);

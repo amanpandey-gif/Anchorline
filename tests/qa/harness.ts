@@ -177,14 +177,14 @@ export function resetQA() {
   qa.readInboxThrows = false;
 }
 
-const ENV_KEYS = ["ALPACA_KEY_ID", "ALPACA_SECRET_KEY", "GEMINI_API_KEY", "MAIL_ADDRESS", "MAIL_APP_PASSWORD", "CRON_SECRET", "DRY_RUN", "REPORT_RECIPIENT", "ALLOWED_SENDERS", "PUBLIC_URL", "KV_REST_API_URL", "KV_REST_API_TOKEN", "UPSTASH_REDIS_REST_URL", "UPSTASH_REDIS_REST_TOKEN"];
+const ENV_KEYS = ["ALPACA_KEY_ID", "ALPACA_SECRET_KEY", "Gemini_API_KEY", "MAIL_ADDRESS", "MAIL_APP_PASSWORD", "CRON_SECRET", "DRY_RUN", "REPORT_RECIPIENT", "ALLOWED_SENDERS", "PUBLIC_URL", "KV_REST_API_URL", "KV_REST_API_TOKEN", "UPSTASH_REDIS_REST_URL", "UPSTASH_REDIS_REST_TOKEN"];
 
 /** Fresh module state (empty memory store), fake world, controlled clock. */
 export async function world(at: string, over: Partial<Scenario> = {}, env: Record<string, string> = {}) {
   vi.resetModules();
   resetQA();
   for (const k of ENV_KEYS) delete process.env[k];
-  Object.assign(process.env, { ALPACA_KEY_ID: "test-key", ALPACA_SECRET_KEY: "test-secret", GEMINI_API_KEY: "test-gemini", MAIL_ADDRESS: "pilot@example.test", MAIL_APP_PASSWORD: "x", CRON_SECRET: "test-cron" }, env);
+  Object.assign(process.env, { ALPACA_KEY_ID: "test-key", ALPACA_SECRET_KEY: "test-secret", Gemini_API_KEY: "test-gemini", MAIL_ADDRESS: "pilot@example.test", MAIL_APP_PASSWORD: "x", CRON_SECRET: "test-cron" }, env);
   const s = { ...baseScenario(new Date(at)), ...over };
   vi.useFakeTimers({ toFake: ["Date"] });
   vi.setSystemTime(s.now);
